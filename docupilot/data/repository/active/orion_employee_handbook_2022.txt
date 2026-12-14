@@ -1,0 +1,10 @@
+Orion Employee Handbook
+Document ID: D019
+Version: 1
+Date: 2022-01-10
+Status: approved
+
+Policy document for Project Orion, effective 2022-01-10.
+Purpose: define the rules that apply to all employees and contractors.
+Scope: applies to every department. Exceptions require written approval from the policy owner.
+Compliance is reviewed annually. Breaches are reported to the compliance team.

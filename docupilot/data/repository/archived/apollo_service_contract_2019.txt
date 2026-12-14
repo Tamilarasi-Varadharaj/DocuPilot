@@ -1,0 +1,10 @@
+Apollo Service Contract 2019
+Document ID: D005
+Version: 1
+Date: 2019-05-02
+Status: approved
+
+This Service Contract is made between GlobalTech Solutions and Nexora Systems Ltd for services related to Project Apollo.
+Effective date: 2019-05-02. Contract value: USD 187,500. Invoices are payable within 30 days of receipt.
+The supplier will deliver the services described in the attached schedules and meet the agreed service levels.
+Liability is limited to the fees paid in the previous 12 months. Disputes are resolved by arbitration.

@@ -1,0 +1,10 @@
+Corporate Security Policy
+Document ID: D027
+Version: 1
+Date: 2023-04-01
+Status: approved
+
+Policy document for Corporate Policies, effective 2023-04-01.
+Purpose: define the rules that apply to all employees and contractors.
+Scope: applies to every department. Exceptions require written approval from the policy owner.
+Compliance is reviewed annually. Breaches are reported to the compliance team.

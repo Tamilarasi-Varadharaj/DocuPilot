@@ -1,0 +1,11 @@
+Vendor Agreement (Project Unknown)
+Document ID: D024
+Version: 1
+Date: 2021-11-09
+Status: approved
+
+This Vendor Agreement is made between GlobalTech Solutions and Unspecified Vendor for deliverables under the referenced project.
+Term: 36 months from the effective date of 2021-11-09. Contract value: USD 520,000. Payment terms: net 30 days.
+Scope: supply, integration and support of the agreed deliverables. Either party may terminate with 90 days written notice.
+Confidentiality: both parties protect confidential information during the term and for 5 years afterwards.
+Governing law: State of Delaware.

@@ -1,0 +1,10 @@
+Orion HR Policy v1
+Document ID: D017
+Version: 1
+Date: 2018-06-01
+Status: superseded
+
+Policy document for Project Orion, effective 2018-06-01.
+Purpose: define the rules that apply to all employees and contractors.
+Scope: applies to every department. Exceptions require written approval from the policy owner.
+Compliance is reviewed annually. Breaches are reported to the compliance team.

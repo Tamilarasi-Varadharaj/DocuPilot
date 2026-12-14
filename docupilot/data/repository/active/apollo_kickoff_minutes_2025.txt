@@ -1,0 +1,11 @@
+Apollo Phase 2 Kickoff Minutes
+Document ID: D009
+Version: 1
+Date: 2025-03-01
+Status: approved
+
+Meeting minutes for Project Apollo, held on 2025-03-01.
+Attendees: project sponsor, project manager, finance lead, procurement lead.
+Decisions: the revised schedule was approved and the risk register will be reviewed monthly.
+Actions: finalize the budget forecast; confirm vendor resourcing; update the stakeholder plan.
+Next meeting: first week of the following month.

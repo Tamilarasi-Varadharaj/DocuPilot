@@ -1,0 +1,10 @@
+Contract Amendment 2
+Document ID: D026
+Version: 1
+Date: 2020-07-14
+Status: approved
+
+This Service Contract is made between GlobalTech Solutions and Unspecified Vendor for services related to the referenced project.
+Effective date: 2020-07-14. Contract value: USD 555,000. Invoices are payable within 30 days of receipt.
+The supplier will deliver the services described in the attached schedules and meet the agreed service levels.
+Liability is limited to the fees paid in the previous 12 months. Disputes are resolved by arbitration.

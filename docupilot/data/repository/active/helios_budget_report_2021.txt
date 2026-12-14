@@ -1,0 +1,10 @@
+Helios Budget Report FY2021
+Document ID: D011
+Version: 1
+Date: 2021-01-31
+Status: approved
+
+Report for Project Helios, dated 2021-01-31.
+Summary: delivery is broadly on track. Spending is within 5 percent of the approved budget.
+Key risks: supplier capacity, scope change requests and integration dependencies.
+Recommendation: continue as planned and review the risks at the next steering committee.

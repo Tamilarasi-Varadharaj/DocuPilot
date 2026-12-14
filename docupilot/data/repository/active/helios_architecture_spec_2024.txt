@@ -1,0 +1,9 @@
+Helios Architecture Specification
+Document ID: D014
+Version: 1
+Date: 2024-08-09
+Status: approved
+
+Architecture specification for Project Helios, version dated 2024-08-09.
+The platform uses a modular service architecture with an API gateway, a relational data store and event-based integration.
+Non-functional requirements: 99.9 percent availability, encryption at rest and in transit, audit logging of all changes.

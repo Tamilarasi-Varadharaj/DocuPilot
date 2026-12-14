@@ -1,0 +1,9 @@
+Helios Invoice 0042
+Document ID: D012
+Version: 1
+Date: 2022-05-14
+Status: approved
+
+Invoice from Brightline Cloud Inc to GlobalTech Solutions for Project Helios, issued on 2022-05-14.
+Description: professional services for the billing period. Amount due: USD 310,000.
+Payment is due within 30 days of the invoice date. Please quote the invoice number on all payments.

@@ -1,0 +1,11 @@
+Helios Vendor Agreement
+Document ID: D015
+Version: 1
+Date: 2020-10-05
+Status: approved
+
+This Vendor Agreement is made between GlobalTech Solutions and Brightline Cloud Inc for deliverables under Project Helios.
+Term: 36 months from the effective date of 2020-10-05. Contract value: USD 362,500. Payment terms: net 30 days.
+Scope: supply, integration and support of the agreed deliverables. Either party may terminate with 90 days written notice.
+Confidentiality: both parties protect confidential information during the term and for 5 years afterwards.
+Governing law: State of Delaware.

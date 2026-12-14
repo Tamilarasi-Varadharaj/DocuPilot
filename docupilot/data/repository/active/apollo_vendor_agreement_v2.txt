@@ -1,0 +1,11 @@
+Apollo Vendor Agreement v2
+Document ID: D002
+Version: 2
+Date: 2022-01-15
+Status: superseded
+
+This Vendor Agreement is made between GlobalTech Solutions and Nexora Systems Ltd for deliverables under Project Apollo.
+Term: 36 months from the effective date of 2022-01-15. Contract value: USD 135,000. Payment terms: net 30 days.
+Scope: supply, integration and support of the agreed deliverables. Either party may terminate with 90 days written notice.
+Confidentiality: both parties protect confidential information during the term and for 5 years afterwards.
+Governing law: State of Delaware.

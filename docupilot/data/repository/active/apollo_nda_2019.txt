@@ -1,0 +1,9 @@
+Apollo Mutual NDA 2019
+Document ID: D006
+Version: 1
+Date: 2019-04-18
+Status: approved
+
+This Mutual Non-Disclosure Agreement is made on 2019-04-18 between GlobalTech Solutions and Nexora Systems Ltd regarding Project Apollo.
+Each party agrees to keep the other party's confidential information secret and to use it only for evaluating the project.
+Obligations last for 5 years from the effective date. Confidential information must be returned or destroyed on request.

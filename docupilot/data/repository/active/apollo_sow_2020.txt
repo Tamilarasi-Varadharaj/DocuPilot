@@ -1,0 +1,10 @@
+Apollo Statement of Work 2020
+Document ID: D008
+Version: 1
+Date: 2020-02-20
+Status: approved
+
+Statement of Work for Project Apollo, issued on 2020-02-20 to Nexora Systems Ltd.
+Deliverables: requirements analysis, solution build, user acceptance testing and handover.
+Milestones: kickoff, design sign-off, build complete, go-live. Estimated effort: 1,200 hours. Budget: USD 240,000.
+Acceptance criteria are agreed with the project sponsor before each milestone payment.

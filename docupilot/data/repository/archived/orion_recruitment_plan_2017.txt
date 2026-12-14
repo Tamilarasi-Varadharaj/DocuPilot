@@ -1,0 +1,9 @@
+Orion Recruitment Plan 2017
+Document ID: D029
+Version: 1
+Date: 2017-02-10
+Status: approved
+
+Recruitment plan for Project Orion, prepared 2017-02-10.
+Planned hires: 6 engineers, 2 analysts and 1 project coordinator across two quarters.
+Sourcing: internal referrals first, then agency support. Budget: USD 607,500.
