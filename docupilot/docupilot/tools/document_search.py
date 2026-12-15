@@ -32,7 +32,7 @@ class SearchInput(BaseModel):
     latest_approved_only: bool = Field(
         False, description="Return only the newest approved version of each document type"
     )
-    limit: int = Field(10, ge=1, le=50),
+    limit: int = Field(10, ge=1, le=50)
     viewer_id: str | None = Field(None, description="Set by the system: limit results to what this user may see")
 
 
@@ -151,7 +151,7 @@ def search_documents(params: SearchInput) -> SearchResult:
     else:
         records.sort(key=lambda d: (d.created_date, d.doc_id), reverse=True)
 
-    records = records[: params.limit]
+    records = records[:params.limit]
     message = (
         f"Found {len(records)} document(s)."
         if records
