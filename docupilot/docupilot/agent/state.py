@@ -55,6 +55,10 @@ class AgentState(TypedDict, total=False):
     tool_name: str
     tool_result: dict[str, Any]
 
+    scratch: list              # tool-call messages for the current turn only
+    turn_results: list[dict[str, Any]]
+    steps: int
+
     # archive workflow
     pending_request_id: str | None
     approval_status: str       # "" | "pending" | "approved" | "rejected"

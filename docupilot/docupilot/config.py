@@ -38,6 +38,7 @@ class Settings(BaseSettings):
     chunk_size: int = 800
     chunk_overlap: int = 120
     top_k: int = 4
+    max_archive_batch: int = 25
 
     def ensure_dirs(self) -> None:
         for path in (

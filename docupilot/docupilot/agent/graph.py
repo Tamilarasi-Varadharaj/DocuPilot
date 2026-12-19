@@ -18,33 +18,23 @@ from docupilot.config import get_settings
 def build_graph(checkpointer):
     graph = StateGraph(AgentState)
 
-    graph.add_node("classify", nodes.classify_node)
+    graph.add_node("begin_turn", nodes.begin_turn_node)
+    graph.add_node("agent", nodes.agent_node)
+    graph.add_node("tools", nodes.tools_node)
     graph.add_node("clarify", nodes.clarify_node)
-    graph.add_node("search", nodes.search_node)
-    graph.add_node("metadata", nodes.metadata_node)
-    graph.add_node("duplicates", nodes.duplicates_node)
-    graph.add_node("candidates", nodes.candidates_node)
-    graph.add_node("retrieve", nodes.retrieve_node)
-    graph.add_node("archive_request", nodes.archive_request_node)
     graph.add_node("approval", nodes.approval_node)
     graph.add_node("execute", nodes.execute_node)
     graph.add_node("respond", nodes.respond_node)
 
-    graph.add_edge(START, "classify")
+    graph.add_edge(START, "begin_turn")
+    graph.add_edge("begin_turn", "agent")
     graph.add_conditional_edges(
-        "classify",
-        nodes.route_after_classify,
-        {name: name for name in (
-            "clarify", "search", "metadata", "duplicates",
-            "candidates", "retrieve", "archive_request", "respond",
-        )},
+        "agent", nodes.route_after_agent,
+        {"tools": "tools", "respond": "respond", "end": END},
     )
-    for tool_node in ("search", "metadata", "duplicates", "candidates", "retrieve"):
-        graph.add_edge(tool_node, "respond")
-
     graph.add_conditional_edges(
-        "archive_request", nodes.route_after_archive_request,
-        {"approval": "approval", "respond": "respond"},
+        "tools", nodes.route_after_tools,
+        {"approval": "approval", "clarify": "clarify", "agent": "agent"},
     )
     graph.add_conditional_edges(
         "approval", nodes.route_after_approval,
@@ -55,7 +45,6 @@ def build_graph(checkpointer):
     graph.add_edge("respond", END)
 
     return graph.compile(checkpointer=checkpointer)
-
 
 @lru_cache
 def get_graph():

@@ -75,7 +75,7 @@ def check_policy(row: Mapping[str, Any], as_of: date) -> PolicyDecision:
     if row["status"] not in ARCHIVABLE_STATUSES:
         reasons.append(PolicyReason(code="STATUS_NOT_ARCHIVABLE", message=f"Status '{row['status']}' cannot be archived (needs approved or superseded)."))
 
-    if age_years < ACTIVE_PERIOD_YEARS:
+    if (as_of - created).days / 365.25 < ACTIVE_PERIOD_YEARS:
         reasons.append(PolicyReason(code="TOO_RECENT", message=f"Document is {age_years} years old; policy requires at least {ACTIVE_PERIOD_YEARS}."))
 
     retention = row["retention_years"]

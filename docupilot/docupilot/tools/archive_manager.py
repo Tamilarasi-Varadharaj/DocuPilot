@@ -161,7 +161,17 @@ def create_archive_request(
                 request_id=None, status="nothing_to_archive", documents=[], skipped=skipped,
                 message=f"None of the requested documents can be archived.{note}",
             )
-
+        limit = get_settings().max_archive_batch
+        if len(eligible) > limit:
+            log_event(
+                requested_by, "archive_request_created", "blocked",
+                details={"reason": "batch_too_large", "count": len(eligible), "limit": limit}, conn=conn,
+            )
+            return ArchiveProposal(
+                request_id=None, status="too_many", documents=[], skipped=skipped,
+                message=f"{len(eligible)} documents qualify, but one request may hold at most {limit}. "
+                        f"Narrow the request by project or document IDs and try again.{note}",
+            )
         request_id = f"REQ-{uuid.uuid4().hex[:8].upper()}"
         conn.execute(
             "INSERT INTO archive_requests (request_id, thread_id, requested_by, doc_ids_json) VALUES (?, ?, ?, ?)",

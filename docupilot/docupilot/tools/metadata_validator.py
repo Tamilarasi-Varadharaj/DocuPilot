@@ -47,7 +47,7 @@ class ValidationInput(BaseModel):
         description="Word to match in document type, title or file name, e.g. 'contract'",
     )
     location: Literal["active", "archived"] | None = None
-    doc_ids: list[str] | None = Field(None, description="Check only these document IDs"),
+    doc_ids: list[str] | None = Field(None, description="Check only these document IDs")
     viewer_id: str | None = Field(None, description="Set by the system: limit results to what this user may see")
 
 

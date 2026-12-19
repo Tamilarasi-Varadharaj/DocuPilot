@@ -4,6 +4,7 @@ import type { ReactNode } from "react";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { useQuery } from "@tanstack/react-query";
+import Image from "next/image";
 
 import { api } from "@/lib/api";
 import { ROLE_BADGE, ROLE_LABEL } from "@/lib/roles";
@@ -31,9 +32,12 @@ export function AppShell({ children }: { children: ReactNode }) {
   return (
     <div className="flex min-h-screen">
       <aside className="sticky top-0 flex h-screen w-64 shrink-0 flex-col border-r border-slate-200 bg-white">
-        <div className="px-6 pb-4 pt-6">
-          <p className="text-lg font-semibold tracking-tight">DocuPilot AI</p>
-          <p className="mt-0.5 text-xs text-slate-500">Document governance agent</p>
+          <div className="flex items-center gap-3 px-6 pb-4 pt-6">
+          <Image src="/logo.svg" alt="DocuPilot logo" width={36} height={36} priority />
+          <div>
+            <p className="text-lg font-semibold leading-tight tracking-tight">DocuPilot AI</p>
+            <p className="text-xs text-slate-500">Document governance agent</p>
+          </div>
         </div>
 
         <nav className="flex-1 space-y-1 px-3">

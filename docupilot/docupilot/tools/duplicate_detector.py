@@ -25,7 +25,7 @@ class DuplicateInput(BaseModel):
     include_possible: bool = Field(
         True, description="Also report near-duplicates (similar text, different file hash)"
     )
-    similarity_threshold: float = Field(SIMILARITY_THRESHOLD, ge=0.5, le=1.0),
+    similarity_threshold: float = Field(SIMILARITY_THRESHOLD, ge=0.5, le=1.0)
     viewer_id: str | None = Field(None, description="Set by the system: limit results to what this user may see")
 
 
