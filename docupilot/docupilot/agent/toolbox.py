@@ -8,6 +8,7 @@ from __future__ import annotations
 import logging
 from dataclasses import dataclass, field
 from typing import Any, Callable, Literal
+from docupilot.tools.document_qa import QAInput, retrieve_passages
 
 from pydantic import BaseModel, Field, ValidationError
 
@@ -71,6 +72,11 @@ class RequestArchiveArgs(BaseModel):
         None, description="Project name: propose every eligible document of this project"
     )
 
+class DocQAArgs(BaseModel):
+    question: str = Field(..., description="The user's question about document content, complete")
+    project: str | None = Field(None, description="Limit to a project, e.g. 'Project Apollo'")
+    doc_type: str | None = Field(None, description="Limit to a document type")
+    doc_id: str | None = Field(None, description="Limit to one document ID, e.g. 'D010'")
 
 # --------------------------------------------------------------------- outcome
 @dataclass
@@ -170,6 +176,10 @@ def _request_archive(user_id: str, thread_id: str | None, a: RequestArchiveArgs)
     pending = proposal.request_id if proposal.status == "pending_approval" else None
     return ToolOutcome(payload, [d.doc_id for d in proposal.documents], pending_request_id=pending)
 
+def _doc_qa(user_id: str, thread_id: str | None, a: DocQAArgs) -> ToolOutcome:
+    result = retrieve_passages(QAInput(**a.model_dump(), viewer_id=user_id))
+    payload = result.model_dump(mode="json")
+    return ToolOutcome(payload, list(dict.fromkeys(p["doc_id"] for p in payload["passages"])))
 
 # -------------------------------------------------------------------- registry
 TOOLS: dict[str, tuple[str, type[BaseModel], Callable[..., ToolOutcome]]] = {
@@ -192,6 +202,11 @@ TOOLS: dict[str, tuple[str, type[BaseModel], Callable[..., ToolOutcome]]] = {
         "Open one ARCHIVED document and return its content. Give doc_id if known, otherwise "
         "project plus doc_type.",
         RetrieveArgs, _retrieve),
+    "document_qa": (
+        "Answer a question about what documents SAY (clauses, terms, dates, obligations). Returns "
+        "cited passages from documents the user may access, or not_found. Not for opening a whole "
+        "document, and not for metadata questions.",
+        DocQAArgs, _doc_qa),    
     "request_archive": (
         "PROPOSE archiving documents. Creates a request that a human must approve; this tool moves "
         "nothing. Give doc_ids, or a project to propose all of its eligible documents.",
